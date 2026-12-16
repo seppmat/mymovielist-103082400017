@@ -296,6 +296,20 @@ class FilmListPage extends StatelessWidget {
               );
             }),
           ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 2, 16, 6),
+            child: Row(
+              children: [
+                Text(
+                  'Ketuk: Detail • Tahan: Edit • Ketuk 2x: Hapus',
+                  style: TextStyle(
+                    fontSize: 11,
+                    color: boneWhite.withValues(alpha: 0.45),
+                  ),
+                ),
+              ],
+            ),
+          ),
           Expanded(
             child: Obx(() {
               final list = c.filmTersaring;
@@ -321,7 +335,7 @@ class FilmListPage extends StatelessWidget {
                 );
               }
               return ListView.builder(
-                padding: const EdgeInsets.fromLTRB(16, 8, 16, 88),
+                padding: const EdgeInsets.fromLTRB(16, 4, 16, 88),
                 itemCount: list.length,
                 itemBuilder: (context, index) {
                   final film = list[index];
@@ -330,6 +344,8 @@ class FilmListPage extends StatelessWidget {
                     onTap: () => Get.to(() => FilmDetailPage(film: film)),
                     onLongPress: () => Get.to(() => FilmEditPage(film: film)),
                     onDoubleTap: () => _konfirmasiHapus(c, film),
+                    onEdit: () => Get.to(() => FilmEditPage(film: film)),
+                    onDelete: () => _konfirmasiHapus(c, film),
                   );
                 },
               );

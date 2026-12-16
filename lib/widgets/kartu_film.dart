@@ -97,6 +97,8 @@ class KartuFilm extends StatelessWidget {
   final VoidCallback? onTap;
   final VoidCallback? onLongPress;
   final VoidCallback? onDoubleTap;
+  final VoidCallback? onEdit;
+  final VoidCallback? onDelete;
 
   const KartuFilm({
     super.key,
@@ -104,6 +106,8 @@ class KartuFilm extends StatelessWidget {
     this.onTap,
     this.onLongPress,
     this.onDoubleTap,
+    this.onEdit,
+    this.onDelete,
   });
 
   @override
@@ -194,12 +198,42 @@ class KartuFilm extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 8),
-                  Text(
-                    DateFormat('dd MMM yyyy').format(film.tglTonton),
-                    style: TextStyle(
-                      fontSize: 11,
-                      color: boneWhite.withValues(alpha: 0.42),
-                    ),
+                  Row(
+                    children: [
+                      Text(
+                        DateFormat('dd MMM yyyy').format(film.tglTonton),
+                        style: TextStyle(
+                          fontSize: 11,
+                          color: boneWhite.withValues(alpha: 0.42),
+                        ),
+                      ),
+                      const Spacer(),
+                      if (onEdit != null)
+                        GestureDetector(
+                          onTap: onEdit,
+                          child: Padding(
+                            padding: const EdgeInsets.symmetric(horizontal: 6),
+                            child: Icon(
+                              Icons.edit_outlined,
+                              size: 17,
+                              color: boneWhite.withValues(alpha: 0.58),
+                            ),
+                          ),
+                        ),
+                      if (onDelete != null)
+                        GestureDetector(
+                          onTap: onDelete,
+                          child: Padding(
+                            padding: const EdgeInsets.only(left: 4),
+                            child: Icon(
+                              Icons.delete_outline_rounded,
+                              size: 18,
+                              color: const Color(0xFFF87171)
+                                  .withValues(alpha: 0.8),
+                            ),
+                          ),
+                        ),
+                    ],
                   ),
                 ],
               ),

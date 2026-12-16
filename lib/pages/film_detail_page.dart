@@ -5,12 +5,53 @@ import 'package:intl/intl.dart';
 import '../controllers/film_controller.dart';
 import '../models/film.dart';
 import '../widgets/kartu_film.dart';
+import 'film_edit_page.dart';
 import 'kamera_page.dart';
 
 class FilmDetailPage extends StatelessWidget {
   final Film film;
 
   const FilmDetailPage({super.key, required this.film});
+
+  void _konfirmasiHapus(FilmController c, Film currentFilm) {
+    const boneWhite = Color(0xFFF4F1EA);
+
+    Get.dialog(
+      AlertDialog(
+        backgroundColor: const Color(0xFF131720),
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(22),
+          side: BorderSide(color: boneWhite.withValues(alpha: 0.1)),
+        ),
+        title: const Text('Konfirmasi Hapus'),
+        content: Text('Hapus film ${currentFilm.judul}?'),
+        actions: [
+          TextButton(
+            onPressed: () => Get.back(),
+            child: Text(
+              'BATAL',
+              style: TextStyle(color: boneWhite.withValues(alpha: 0.7)),
+            ),
+          ),
+          ElevatedButton(
+            onPressed: () {
+              Get.back();
+              Get.back();
+              c.hapusFilm(currentFilm.id);
+            },
+            style: ElevatedButton.styleFrom(
+              backgroundColor: const Color(0xFFDC2626),
+              foregroundColor: boneWhite,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(14),
+              ),
+            ),
+            child: const Text('OK'),
+          ),
+        ],
+      ),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -58,7 +99,7 @@ class FilmDetailPage extends StatelessWidget {
                     decoration: BoxDecoration(
                       gradient: LinearGradient(
                         colors: [
-                          Colors.black.withValues(alpha: 0.4),
+                          Colors.black.withValues(alpha: 0.45),
                           Colors.transparent,
                           const Color(0xFF0B0D12),
                         ],
@@ -74,23 +115,69 @@ class FilmDetailPage extends StatelessWidget {
                         horizontal: 16,
                         vertical: 8,
                       ),
-                      child: GestureDetector(
-                        onTap: () => Get.back(),
-                        child: Container(
-                          padding: const EdgeInsets.all(10),
-                          decoration: BoxDecoration(
-                            color: const Color(0xFF0B0D12)
-                                .withValues(alpha: 0.65),
-                            borderRadius: BorderRadius.circular(14),
-                            border: Border.all(
-                              color: boneWhite.withValues(alpha: 0.14),
+                      child: Row(
+                        children: [
+                          GestureDetector(
+                            onTap: () => Get.back(),
+                            child: Container(
+                              padding: const EdgeInsets.all(10),
+                              decoration: BoxDecoration(
+                                color: const Color(0xFF0B0D12)
+                                    .withValues(alpha: 0.65),
+                                borderRadius: BorderRadius.circular(14),
+                                border: Border.all(
+                                  color: boneWhite.withValues(alpha: 0.14),
+                                ),
+                              ),
+                              child: const Icon(
+                                Icons.arrow_back_rounded,
+                                color: boneWhite,
+                              ),
                             ),
                           ),
-                          child: const Icon(
-                            Icons.arrow_back_rounded,
-                            color: boneWhite,
+                          const Spacer(),
+                          GestureDetector(
+                            onTap: () =>
+                                Get.to(() => FilmEditPage(film: currentFilm)),
+                            child: Container(
+                              padding: const EdgeInsets.all(10),
+                              decoration: BoxDecoration(
+                                color: const Color(0xFF0B0D12)
+                                    .withValues(alpha: 0.65),
+                                borderRadius: BorderRadius.circular(14),
+                                border: Border.all(
+                                  color: boneWhite.withValues(alpha: 0.14),
+                                ),
+                              ),
+                              child: const Icon(
+                                Icons.edit_outlined,
+                                color: boneWhite,
+                                size: 20,
+                              ),
+                            ),
                           ),
-                        ),
+                          const SizedBox(width: 8),
+                          GestureDetector(
+                            onTap: () => _konfirmasiHapus(c, currentFilm),
+                            child: Container(
+                              padding: const EdgeInsets.all(10),
+                              decoration: BoxDecoration(
+                                color: const Color(0xFF0B0D12)
+                                    .withValues(alpha: 0.65),
+                                borderRadius: BorderRadius.circular(14),
+                                border: Border.all(
+                                  color: const Color(0xFFF87171)
+                                      .withValues(alpha: 0.35),
+                                ),
+                              ),
+                              child: const Icon(
+                                Icons.delete_outline_rounded,
+                                color: Color(0xFFF87171),
+                                size: 20,
+                              ),
+                            ),
+                          ),
+                        ],
                       ),
                     ),
                   ),
