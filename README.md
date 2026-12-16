@@ -8,9 +8,9 @@ Aplikasi katalog film pribadi berbasis Flutter untuk mencatat film yang sudah di
 
 | Item | Keterangan |
 | :--- | :--- |
-| **Nama** | [Isi Nama Lengkap] |
+| **Nama** | Yosep Warih Martua Manik |
 | **NIM** | `103082400017` |
-| **Kelas** | [Isi Kelas] |
+| **Kelas** | `SE-07-02` |
 | **Mata Kuliah** | Pemrograman Perangkat Bergerak (UTS Take-Home 2026/2027) |
 | **Repository** | `mymovielist-103082400017` |
 
@@ -24,12 +24,12 @@ Aplikasi katalog film pribadi berbasis Flutter untuk mencatat film yang sudah di
 2. **Daftar Film & Filter Genre**
    - Filter chip genre reaktif (`Semua`, `Action`, `Drama`, `Comedy`, `Horror`, `Sci-Fi`).
    - Interaksi item:
-     - **Tap (`onTap`)**: Buka halaman Detail Film.
-     - **Long Press (`onLongPress`)**: Buka halaman Edit Film (form ter-prefill).
-     - **Double Tap (`onDoubleTap`)**: Dialog konfirmasi hapus film.
+     - **Tap (`onTap`)** / lihat kartu: Buka halaman Detail Film.
+     - **Long Press (`onLongPress`)** / ikon Edit: Buka halaman Edit Film (form ter-prefill).
+     - **Double Tap (`onDoubleTap`)** / ikon Hapus: Dialog konfirmasi hapus film.
    - **FAB -> SnackBar (`TAMBAH`) -> Dialog Form**: Validasi judul minimal 2 karakter, dropdown genre, slider rating (`0.0–10.0`, step `0.5`), date picker tanggal tonton, dan catatan.
 3. **Halaman Detail & Integrasi Kamera**
-   - Menampilkan poster film, genre, rating, tanggal tonton, dan catatan.
+   - Menampilkan poster film, genre, rating, tanggal tonton, catatan, serta tombol Edit dan Hapus.
    - FAB **Foto Poster** membuka `KameraFilmPage` dengan switch kamera depan/belakang (disertai notifikasi jika kamera sekunder tidak tersedia), tombol capture, thumbnail `60x60` di pojok kanan atas, dan `ModalBottomSheet` pratinjau foto untuk disimpan ke `posterPath`.
 4. **Halaman Profil**
    - Form biodata 4 field (`Nama Lengkap`, `NIM`, `Kelas`, `Email`) dengan validasi dan kartu ringkasan profil tersimpan.
@@ -40,20 +40,19 @@ Aplikasi katalog film pribadi berbasis Flutter untuk mencatat film yang sudah di
 
 ## Screenshot Aplikasi
 
-Simpan minimal 5 screenshot aplikasi yang berjalan di emulator ke folder `docs/screenshots/` dengan penamaan berikut:
+| Beranda | Daftar Film | Profil |
+| :---: | :---: | :---: |
+| ![Beranda](docs/screenshots/01_beranda.png) | ![Daftar Film](docs/screenshots/02_daftar_film.png) | ![Profil](docs/screenshots/03_profil.png) |
 
-- `docs/screenshots/01_beranda.png`
-- `docs/screenshots/02_daftar_film.png`
-- `docs/screenshots/03_tambah_film.png`
-- `docs/screenshots/04_detail_film.png`
-- `docs/screenshots/05_kamera_poster.png`
-- `docs/screenshots/06_profil.png`
+| Dialog Tambah Film | Halaman Edit Film |
+| :---: | :---: |
+| ![Tambah Film](docs/screenshots/04_tambah_film.png) | ![Edit Film](docs/screenshots/05_edit_film.png) |
 
 ---
 
 ## Tech Stack
 
-- **Framework**: Flutter 3.x (Dart 3.x)
+- **Framework**: Flutter 3.47.5 (Dart 3.13.4)
 - **State Management & Navigasi**: `get` (GetX)
 - **Kamera**: `camera`
 - **Tipografi**: `google_fonts` (`Plus Jakarta Sans`)
@@ -94,7 +93,7 @@ test/
 1. Pastikan Flutter SDK sudah terpasang (`flutter --version`).
 2. Clone repository dan masuk ke direktori project:
    ```bash
-   git clone https://github.com/<username-github>/mymovielist-103082400017.git
+   git clone https://github.com/Seppmat/mymovielist-103082400017.git
    cd mymovielist-103082400017
    ```
 3. Unduh dependencies:
