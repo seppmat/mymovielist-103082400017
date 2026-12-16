@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Laporan UTS PPB - MyMovieList (103082400017)</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 20mm 18mm 20mm 18mm;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #1e293b;
+      line-height: 1.55;
+      font-size: 11pt;
+      margin: 0;
+      padding: 0;
+    }
+    .page-break {
+      page-break-after: always;
+    }
+    .cover {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 245mm;
+      text-align: center;
+      padding: 18mm 10mm;
+      border: 2px solid #0f172a;
+      border-radius: 12px;
+    }
+    .cover-top h3 {
+      margin: 0;
+      font-size: 13pt;
+      letter-spacing: 1px;
+      color: #334155;
+    }
+    .cover-top p {
+      margin: 4px 0 0;
+      font-size: 11pt;
+      color: #64748b;
+    }
+    .cover-title h1 {
+      font-size: 26pt;
+      color: #0f172a;
+      margin: 0 0 10px;
+    }
+    .cover-title h2 {
+      font-size: 15pt;
+      font-weight: 500;
+      color: #334155;
+      margin: 0 0 16px;
+    }
+    .cover-badge {
+      display: inline-block;
+      padding: 8px 20px;
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 20px;
+      font-size: 10.5pt;
+      font-weight: 600;
+    }
+    .cover-info {
+      text-align: left;
+      max-width: 400px;
+      margin: 0 auto;
+      border-top: 1px solid #cbd5e1;
+      border-bottom: 1px solid #cbd5e1;
+      padding: 14px 0;
+    }
+    .cover-info table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .cover-info td {
+      padding: 5px 4px;
+      border: none;
+      font-size: 11pt;
+    }
+    .cover-footer p {
+      margin: 3px 0;
+      font-size: 11pt;
+      font-weight: 600;
+      color: #0f172a;
+    }
+    h1.section-title {
+      font-size: 15pt;
+      color: #0f172a;
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 6px;
+      margin: 0 0 14px;
+    }
+    h2 {
+      font-size: 12.5pt;
+      color: #1e293b;
+      margin: 16px 0 8px;
+    }
+    p {
+      margin: 0 0 10px;
+      text-align: justify;
+    }
+    ul, ol {
+      margin: 0 0 12px 20px;
+      padding: 0;
+    }
+    li {
+      margin-bottom: 4px;
+    }
+    pre {
+      background: #0f172a;
+      color: #f1f5f9;
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-family: Consolas, 'Courier New', monospace;
+      font-size: 9pt;
+      line-height: 1.45;
+      overflow-x: hidden;
+      white-space: pre-wrap;
+      margin: 10px 0 14px;
+    }
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 14px;
+      font-size: 10pt;
+    }
+    table.data-table th, table.data-table td {
+      border: 1px solid #cbd5e1;
+      padding: 7px 10px;
+      text-align: left;
+    }
+    table.data-table th {
+      background: #f1f5f9;
+      color: #0f172a;
+      font-weight: 700;
+    }
+    .screenshot-box {
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      padding: 18px;
+      text-align: center;
+      color: #475569;
+      background: #f8fafc;
+      margin: 12px 0;
+      font-size: 10pt;
+    }
+    .note-box {
+      background: #f1f5f9;
+      border-left: 4px solid #0f172a;
+      padding: 10px 14px;
+      margin: 10px 0 14px;
+      font-size: 10pt;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HALAMAN 1: COVER -->
+  <div class="cover page-break">
+    <div class="cover-top">
+      <h3>LAPORAN UJIAN TENGAH SEMESTER (TAKE-HOME PROJECT)</h3>
+      <p>PEMROGRAMAN PERANGKAT BERGERAK</p>
+    </div>
+
+    <div class="cover-title">
+      <div class="cover-badge">FLUTTER • GETX • CAMERA</div>
+      <h1 style="margin-top: 18px;">MyMovieList</h1>
+      <h2>Aplikasi Katalog Film Pribadi Berbasis Flutter</h2>
+    </div>
+
+    <div class="cover-info">
+      <table>
+        <tr><td><strong>Nama Mahasiswa</strong></td><td>: [Isi Nama Lengkap]</td></tr>
+        <tr><td><strong>NIM</strong></td><td>: 103082400017</td></tr>
+        <tr><td><strong>Kelas</strong></td><td>: [Isi Kelas]</td></tr>
+        <tr><td><strong>Repository GitHub</strong></td><td>: mymovielist-103082400017</td></tr>
+        <tr><td><strong>Semester</strong></td><td>: Ganjil 2026/2027</td></tr>
+      </table>
+    </div>
+
+    <div class="cover-footer">
+      <p>LABORATORIUM PRAKTIKUM INFORMATIKA</p>
+      <p>FAKULTAS INFORMATIKA - TELKOM UNIVERSITY</p>
+      <p style="font-weight: 400; color: #64748b; margin-top: 6px;">2026</p>
+    </div>
+  </div>
+
+  <!-- HALAMAN 2: BAB 1 PENDAHULUAN -->
+  <div class="page-break">
+    <h1 class="section-title">1. Pendahuluan</h1>
+    <h2>1.1 Latar Belakang</h2>
+    <p>
+      Perkembangan perangkat bergerak menuntut pengembang aplikasi untuk mampu merancang antarmuka yang responsif, pengelolaan state yang terstruktur, serta integrasi perangkat keras seperti kamera secara aman. Aplikasi <strong>MyMovieList</strong> dikembangkan sebagai proyek Ujian Tengah Semester (UTS) Take-Home mata kuliah Pemrograman Perangkat Bergerak menggunakan framework Flutter.
+    </p>
+    <p>
+      Aplikasi ini berfungsi sebagai katalog film pribadi untuk mencatat judul film, genre, rating, tanggal menonton, catatan pribadi, serta foto poster yang dapat diambil langsung menggunakan kamera perangkat. Seluruh alur state management dan navigasi dirancang menggunakan library <strong>GetX</strong> tanpa menggunakan <code>setState()</code> untuk data film maupun <code>Navigator.push()</code>.
+    </p>
+
+    <h2>1.2 Tujuan Pengembangan</h2>
+    <ul>
+      <li>Menerapkan fungsi pengolahan data Dart beserta pengujian otomatis menggunakan <code>flutter_test</code>.</li>
+      <li>Merancang antarmuka multi-halaman dengan <code>BottomNavigationBar</code>, <code>IndexedStack</code>, dan layout <code>Stack</code> bertema gelap (<em>Dark Snow</em>).</li>
+      <li>Mengimplementasikan operasi CRUD (Create, Read, Update, Delete) yang reaktif menggunakan <code>GetxController</code> dan <code>Obx</code>.</li>
+      <li>Mengintegrasikan fitur kamera melalui package <code>camera</code> untuk pengambilan foto poster film.</li>
+    </ul>
+
+    <h2>1.3 Spesifikasi Lingkungan Pengembangan</h2>
+    <table class="data-table">
+      <thead>
+        <tr><th>Komponen</th><th>Versi / Keterangan</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Flutter SDK</td><td>3.47.5 (Channel Stable)</td></tr>
+        <tr><td>Dart SDK</td><td>3.13.4</td></tr>
+        <tr><td>State Management & Navigasi</td><td>get ^4.7.3</td></tr>
+        <tr><td>Integrasi Kamera</td><td>camera ^0.12.2</td></tr>
+        <tr><td>Tipografi & Format Tanggal</td><td>google_fonts ^9.0.0, intl ^0.20.3</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- HALAMAN 3: BAB 2 ARSITEKTUR & STRUKTUR FOLDER -->
+  <div class="page-break">
+    <h1 class="section-title">2. Arsitektur Aplikasi & Struktur Folder</h1>
+    <h2>2.1 Pola Arsitektur</h2>
+    <p>
+      Aplikasi menerapkan pemisahan tanggung jawab (<em>separation of concerns</em>) berbasis pola Model-View-Controller (MVC) dengan GetX. Seluruh data reaktif disimpan pada <code>FilmController</code> yang didaftarkan di <code>main.dart</code> menggunakan <code>Get.put(FilmController())</code> sehingga dapat diakses di halaman mana pun via <code>Get.find&lt;FilmController&gt;()</code>.
+    </p>
+
+    <h2>2.2 Struktur Direktori</h2>
+    <pre>lib/
+├── main.dart
+├── models/
+│   └── film.dart
+├── controllers/
+│   └── film_controller.dart
+├── pages/
+│   ├── home_page.dart
+│   ├── beranda_page.dart
+│   ├── film_list_page.dart
+│   ├── profil_page.dart
+│   ├── film_detail_page.dart
+│   ├── film_edit_page.dart
+│   └── kamera_page.dart
+├── utils/
+│   └── statistik.dart
+└── widgets/
+    ├── kartu_film.dart
+    └── chip_filter.dart
+test/
+└── statistik_test.dart</pre>
+
+    <h2>2.3 Ringkasan Peran Berkas</h2>
+    <table class="data-table">
+      <thead>
+        <tr><th>Folder / File</th><th>Tanggung Jawab</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>models/film.dart</code></td><td>Representasi entitas film dengan 7 atribut wajib.</td></tr>
+        <tr><td><code>controllers/film_controller.dart</code></td><td>Pengelolaan <code>daftarFilm.obs</code>, <code>filterGenre.obs</code>, dan method CRUD.</td></tr>
+        <tr><td><code>utils/statistik.dart</code></td><td>Fungsi komputasi rata-rata rating, genre terbanyak, dan filter favorit.</td></tr>
+        <tr><td><code>widgets/</code></td><td>Komponen reusable <code>KartuFilm</code>, <code>PosterFilm</code>, dan <code>ChipFilter</code>.</td></tr>
+        <tr><td><code>pages/</code></td><td>Halaman multi-tab, halaman detail, halaman edit, dan kamera poster.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- HALAMAN 4: BAB 3 MODEL DATA, FUNGSI STATISTIK & UNIT TEST -->
+  <div class="page-break">
+    <h1 class="section-title">3. Model Data, Fungsi Statistik & Unit Test</h1>
+    <h2>3.1 Implementasi Model Film</h2>
+    <p>
+      Kelas <code>Film</code> pada <code>lib/models/film.dart</code> menyimpan identitas unik film, judul, genre, rating (0.0–10.0), tanggal tonton, catatan, dan <code>posterPath</code> yang bersifat nullable agar dapat diisi dari asset awal maupun hasil tangkapan kamera.
+    </p>
+    <pre>class Film {
+  String id;
+  String judul;
+  String genre;
+  double rating;
+  DateTime tglTonton;
+  String catatan;
+  String? posterPath;
+
+  Film({
+    required this.id,
+    required this.judul,
+    required this.genre,
+    required this.rating,
+    required this.tglTonton,
+    required this.catatan,
+    this.posterPath,
+  });
+}</pre>
+
+    <h2>3.2 Fungsi Utilitas Statistik</h2>
+    <p>
+      Berkas <code>lib/utils/statistik.dart</code> menyediakan tiga fungsi murni yang digunakan di halaman Beranda dan diuji pada <code>test/statistik_test.dart</code>:
+    </p>
+    <pre>double hitungRataRating(List&lt;Film&gt; daftarFilm) {
+  if (daftarFilm.isEmpty) return 0.0;
+  final total = daftarFilm.fold&lt;double&gt;(0.0, (sum, film) =&gt; sum + film.rating);
+  return double.parse((total / daftarFilm.length).toStringAsFixed(2));
+}
+
+String genreTerbanyak(List&lt;Film&gt; daftarFilm) {
+  if (daftarFilm.isEmpty) return 'Belum ada';
+  final Map&lt;String, int&gt; frekuensi = {};
+  for (final film in daftarFilm) {
+    frekuensi[film.genre] = (frekuensi[film.genre] ?? 0) + 1;
+  }
+  ...
+}</pre>
+
+    <h2>3.3 Hasil Pengujian Unit Test</h2>
+    <p>
+      Pengujian dijalankan menggunakan perintah <code>flutter test test/statistik_test.dart</code> dengan 6 skenario test case (list kosong, pembulatan 2 desimal, frekuensi genre terbanyak, filter favorit berurutan descending, dan kondisi kosong). Seluruh 6 test case lulus 100%.
+    </p>
+  </div>
+
+  <!-- HALAMAN 5: BAB 4 UI MULTI-PAGE & TEMA DARK SNOW -->
+  <div class="page-break">
+    <h1 class="section-title">4. Antarmuka Multi-Page & Desain Visual</h1>
+    <h2>4.1 Konsep Tema Dark Snow</h2>
+    <p>
+      Antarmuka dirancang dengan palet warna gelap obsidian (<code>#0B0D12</code>) dipadukan permukaan slate gelap (<code>#131720</code>), teks putih tulang (<code>#F4F1EA</code>), aksen emas hangat (<code>#E0B05C</code>), serta bayangan lembut bernuansa es dengan opasitas rendah. Seluruh komponen menggunakan sudut membulat (<em>rounded corners</em>) dan tipografi <strong>Plus Jakarta Sans</strong>.
+    </p>
+
+    <h2>4.2 Navigasi Bottom Navigation & IndexedStack</h2>
+    <p>
+      Pada <code>lib/pages/home_page.dart</code>, perpindahan antar 3 tab (Beranda, Daftar Film, Profil) menggunakan <code>IndexedStack</code> agar state guliran dan input form pada masing-masing tab tetap terjaga ketika pengguna berpindah halaman.
+    </p>
+
+    <h2>4.3 Halaman Beranda (Stack Layout & Carousel)</h2>
+    <p>
+      Halaman Beranda memadukan <code>Stack</code> berisi header gradient dengan kartu statistik yang tumpang tindih (<em>overlapping card</em>) secara reaktif menggunakan <code>Obx</code> untuk menampilkan Total Film, Rata-rata Rating, dan Genre Top, diikuti daftar horizontal 3 film terbaru serta daftar pilihan rating tinggi.
+    </p>
+    <div class="screenshot-box">
+      [Tempat Screenshot 01 — Tampilan Beranda pada Emulator]<br>
+      File referensi: <code>docs/screenshots/01_beranda.png</code>
+    </div>
+  </div>
+
+  <!-- HALAMAN 6: LANJUTAN UI (HALAMAN PROFIL) -->
+  <div class="page-break">
+    <h1 class="section-title">4. Antarmuka Multi-Page (Lanjutan: Halaman Profil)</h1>
+    <h2>4.4 Alur Halaman Profil</h2>
+    <p>
+      Halaman Profil (<code>lib/pages/profil_page.dart</code>) menyediakan empat <code>TextField</code> dengan ikon prefix untuk Nama Lengkap, NIM, Kelas, dan Email. Alur interaksi dibuat jelas:
+    </p>
+    <ol>
+      <li>Pengguna mengisi seluruh data diri pada form biodata.</li>
+      <li>Ketika tombol <strong>SIMPAN</strong> ditekan, sistem melakukan validasi kelengkapan field dan menampilkan notifikasi peringatan jika ada field yang kosong.</li>
+      <li>Jika valid, biodata disimpan ke state dan ditampilkan pada kartu ringkasan profil lengkap dengan inisial avatar serta tombol reset untuk mengubah atau mengosongkan profil.</li>
+    </ol>
+    <pre>void _simpanProfil() {
+  if (nama.isEmpty || nim.isEmpty || kelas.isEmpty || email.isEmpty) {
+    Get.snackbar('Data Belum Lengkap', 'Harap lengkapi semua field biodata terlebih dahulu.', ...);
+    return;
+  }
+  setState(() {
+    _savedNama = nama; _savedNim = nim; _savedKelas = kelas; _savedEmail = email;
+    _sudahTersimpan = true;
+  });
+}</pre>
+    <div class="screenshot-box">
+      [Tempat Screenshot 06 — Tampilan Halaman Profil pada Emulator]<br>
+      File referensi: <code>docs/screenshots/06_profil.png</code>
+    </div>
+  </div>
+
+  <!-- HALAMAN 7: BAB 5 FORM, DIALOG, DAN VALIDASI -->
+  <div class="page-break">
+    <h1 class="section-title">5. Form, Dialog, dan Interaksi</h1>
+    <h2>5.1 Alur Penambahan Film Baru</h2>
+    <p>
+      Di tab Daftar Film (<code>lib/pages/film_list_page.dart</code>), tombol <code>FloatingActionButton</code> di pojok kanan bawah memicu <code>SnackBar</code> dengan pesan <em>"Mau tambah film?"</em> dan tombol aksi <strong>TAMBAH</strong>. Menekan aksi tersebut membuka <code>AlertDialog</code> formulir tambah film.
+    </p>
+
+    <h2>5.2 Komponen Wajib & Validasi Form</h2>
+    <ul>
+      <li><strong>TextField Judul</strong>: Validasi wajib diisi minimal 2 karakter; menampilkan pesan error inline di bawah input dan <code>Get.snackbar</code> peringatan jika tidak valid.</li>
+      <li><strong>Dropdown Genre</strong>: Menyediakan 5 pilihan genre (Action, Drama, Comedy, Horror, Sci-Fi).</li>
+      <li><strong>Slider Rating</strong>: Rentang nilai 0.0 hingga 10.0 dengan 20 divisi (step 0.5).</li>
+      <li><strong>DatePicker Tanggal Tonton</strong>: Default tanggal hari ini saat dialog dibuka.</li>
+      <li><strong>TextField Catatan</strong>: Input catatan multi-baris dengan <code>maxLines: 3</code>.</li>
+    </ul>
+    <div class="screenshot-box">
+      [Tempat Screenshot 03 — Dialog Form Tambah Film & Validasi]<br>
+      File referensi: <code>docs/screenshots/03_tambah_film.png</code>
+    </div>
+  </div>
+
+  <!-- HALAMAN 8: BAB 6 CRUD & NAVIGASI -->
+  <div class="page-break">
+    <h1 class="section-title">6. Implementasi CRUD & Navigasi</h1>
+    <h2>6.1 Interaksi Item pada Daftar Film</h2>
+    <p>
+      Setiap item film dirender oleh widget reusable <code>KartuFilm</code> dengan tiga gestur interaksi berbeda:
+    </p>
+    <ul>
+      <li><strong>onTap</strong>: Membuka <code>FilmDetailPage</code> menggunakan <code>Get.to()</code> untuk menampilkan poster penuh, genre, rating, tanggal tonton, dan catatan.</li>
+      <li><strong>onLongPress</strong>: Membuka <code>FilmEditPage</code> dengan seluruh input form terisi otomatis (<em>pre-filled</em>) sesuai data film yang dipilih.</li>
+      <li><strong>onDoubleTap</strong>: Menampilkan dialog konfirmasi penghapusan <em>"Hapus film [judul]?"</em>; menekan <strong>OK</strong> memanggil <code>c.hapusFilm(film.id)</code>.</li>
+    </ul>
+    <pre>KartuFilm(
+  film: film,
+  onTap: () =&gt; Get.to(() =&gt; FilmDetailPage(film: film)),
+  onLongPress: () =&gt; Get.to(() =&gt; FilmEditPage(film: film)),
+  onDoubleTap: () =&gt; _konfirmasiHapus(c, film),
+)</pre>
+    <div class="screenshot-box">
+      [Tempat Screenshot 02 & 04 — Daftar Film dan Halaman Detail]<br>
+      File referensi: <code>docs/screenshots/02_daftar_film.png</code> &amp; <code>04_detail_film.png</code>
+    </div>
+  </div>
+
+  <!-- HALAMAN 9: BAB 7 STATE MANAGEMENT GETX -->
+  <div class="page-break">
+    <h1 class="section-title">7. State Management GetX</h1>
+    <h2>7.1 Pengaturan GetMaterialApp & FilmController</h2>
+    <p>
+      Root aplikasi menggunakan <code>GetMaterialApp</code> pada <code>lib/main.dart</code> dan mendaftarkan <code>FilmController</code> via <code>Get.put(FilmController())</code>. Seluruh data film dikelola secara reaktif di dalam <code>var daftarFilm = &lt;Film&gt;[].obs</code> (berisi 18 katalog film Indonesia dan internasional) dan <code>var filterGenre = ''.obs</code>.
+    </p>
+    <pre>void tambahFilm(Film film) {
+  daftarFilm.add(film);
+  Get.snackbar('Berhasil Ditambahkan', '"${film.judul}" masuk ke katalogmu.',
+    backgroundColor: const Color(0xFF14532D), ...);
+}
+
+void gantiFilter(String genre) {
+  filterGenre.value = (filterGenre.value == genre) ? '' : genre;
+}</pre>
+
+    <h2>7.2 Reaktivitas UI & Notifikasi Snackbar</h2>
+    <p>
+      Setiap perubahan pada <code>daftarFilm</code> atau <code>filterGenre</code> secara otomatis memperbarui statistik Beranda, carousel film terbaru, chip filter aktif, dan daftar film di <code>FilmListPage</code> tanpa pemanggilan <code>setState()</code>. Aplikasi memiliki lebih dari 4 variasi warna <code>Get.snackbar</code> sesuai konteks aksi (tambah hijau, edit biru gelap, hapus merah, validasi amber).
+    </p>
+  </div>
+
+  <!-- HALAMAN 10: BAB 8 INTEGRASI KAMERA -->
+  <div class="page-break">
+    <h1 class="section-title">8. Integrasi Kamera Poster Film</h1>
+    <h2>8.1 Konfigurasi Android & Kamera</h2>
+    <p>
+      Integrasi kamera menggunakan package <code>camera</code> dengan penambahan izin <code>android.permission.CAMERA</code> pada <code>AndroidManifest.xml</code> dan peningkatan <code>minSdk = 21</code> di <code>android/app/build.gradle.kts</code>.
+    </p>
+
+    <h2>8.2 Alur Pengambilan Foto & Penanganan Error</h2>
+    <p>
+      Pada <code>KameraFilmPage</code> (<code>lib/pages/kamera_page.dart</code>), kamera default memprioritaskan lensa belakang. Jika perangkat tidak memiliki kamera belakang atau hanya memiliki satu kamera saat tombol <em>Switch Camera</em> ditekan, aplikasi menampilkan notifikasi informatif melalui <code>Get.snackbar</code> tanpa mengalami crash.
+    </p>
+    <p>
+      Foto hasil tangkapan muncul sebagai thumbnail berukuran <code>60x60</code> di pojok kanan atas. Mengetuk thumbnail akan membuka <code>ModalBottomSheet</code> berisi pratinjau penuh, tombol <strong>Close</strong>, dan tombol <strong>Gunakan Foto Ini</strong> yang menyimpan path foto ke <code>controller.setPosterPath()</code>. Untuk kompatibilitas lintas platform (Android &amp; Flutter Web), widget <code>PosterFilm</code> memisahkan mekanisme render menggunakan <code>kIsWeb</code>.
+    </p>
+    <div class="screenshot-box">
+      [Tempat Screenshot 05 — Halaman Kamera & ModalBottomSheet Pratinjau]<br>
+      File referensi: <code>docs/screenshots/05_kamera_poster.png</code>
+    </div>
+  </div>
+
+  <!-- HALAMAN 11: BAB 9 REFLEKSI PERSONAL & DAFTAR PUSTAKA -->
+  <div>
+    <h1 class="section-title">9. Refleksi Personal & Daftar Pustaka</h1>
+    <h2>9.1 Kendala yang Dihadapi & Cara Mengatasinya</h2>
+    <ul>
+      <li>
+        <strong>Assertion Error <code>Image.file</code> pada Flutter Web</strong>: Saat menguji fitur kamera di browser, <code>camera_web</code> mengembalikan path berformat <code>blob:</code> sehingga pemanggilan <code>Image.file</code> gagal. Masalah ini diselesaikan dengan memanfaatkan konstanta <code>kIsWeb</code> untuk memilih <code>Image.network</code> di Web dan <code>Image.file</code> pada perangkat mobile.
+      </li>
+      <li>
+        <strong>Rate Limit Host Gambar Eksternal</strong>: Pengambilan banyak poster secara bersamaan dari server eksternal memicu error HTTP 429. Solusinya adalah menyimpan aset poster terverifikasi ke direktori <code>assets/posters/</code> sambil tetap mempertahankan dukungan URL jaringan dan file lokal kamera.
+      </li>
+      <li>
+        <strong>Konsistensi Tema Gelap & Alur Switch Kamera</strong>: Penyesuaian warna aksen biru terang yang kurang menyatu dengan latar gelap diperbaiki dengan menggantinya menjadi kombinasi putih tulang, emas hangat, dan bayangan es beropasitas rendah, serta menambahkan notifikasi <code>Get.snackbar</code> saat kamera sekunder tidak tersedia.
+      </li>
+    </ul>
+
+    <h2>9.2 Daftar Pustaka</h2>
+    <ol>
+      <li>Google LLC. (2026). <em>Flutter Documentation — Building Layouts &amp; Testing</em>. Diakses dari https://docs.flutter.dev</li>
+      <li>Jonatas Borges. (2026). <em>GetX State Management &amp; Route Management Documentation</em>. Diakses dari https://pub.dev/packages/get</li>
+      <li>Flutter Team. (2026). <em>Camera Plugin for Flutter</em>. Diakses dari https://pub.dev/packages/camera</li>
+      <li>Google Fonts. (2026). <em>Plus Jakarta Sans Typeface</em>. Diakses dari https://fonts.google.com</li>
+    </ol>
+  </div>
+
+</body>
+</html>
